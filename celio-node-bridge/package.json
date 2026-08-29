@@ -1,0 +1,26 @@
+{
+  "name": "celio-node-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Node.js runner for the existing CELIO Client communication core",
+  "type": "commonjs",
+  "scripts": {
+    "host": "ts-node --transpile-only src/main.ts",
+    "guest": "ts-node --transpile-only src/guest.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@angular/core": "^20.1.0",
+    "rxjs": "~7.8.0",
+    "socket.io-client": "^4.8.1",
+    "true-myth": "^9.1.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "@types/ws": "^8.18.1",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8.2"
+  }
+}
